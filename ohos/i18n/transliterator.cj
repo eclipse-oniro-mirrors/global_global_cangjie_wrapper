@@ -43,7 +43,6 @@ public class Transliterator {
 
     /**
      * Creates a **Transliterator** object based on the specified ID.
-     * If the specified ID is not supported, a **BusinessException** is thrown.
      *
      * @param { String } id - ID supported by the **Transliterator** object.
      * @returns { Transliterator } **Transliterator** object.
