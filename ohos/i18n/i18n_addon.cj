@@ -24,7 +24,8 @@ foreign {
 }
 
 /**
- * Checks whether a language is an RTL language. For an RTL language, UI mirroring is required.
+ * Checks whether a language is an RTL language. For an RTL language,
+ * [UI mirroring](docroot://internationalization/i18n-ui-design.md#ui-mirroring) is required.
  *
  * @param { String } locale - System locale, which consists of the language, script, and country/region.
  * @returns { Bool } Whether a language is an RTL language. The value **true** indicates that the language is an

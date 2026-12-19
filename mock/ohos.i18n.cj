@@ -26,7 +26,8 @@ public func getCalendar(locale: String, calendarType!: ?CalendarType = None): Ca
 }
 
 /**
- * Checks whether a language is an RTL language. For an RTL language, UI mirroring is required.
+ * Checks whether a language is an RTL language. For an RTL language,
+ * [UI mirroring](docroot://internationalization/i18n-ui-design.md#ui-mirroring) is required.
  *
  * @param { String } locale - System locale, which consists of the language, script, and country/region.
  * @returns { Bool } Whether a language is an RTL language. The value **true** indicates that the language is an
@@ -41,7 +42,7 @@ public func isRTL(locale: String): Bool {
 }
 
 /**
- * Provides text transliteration capabilities, such as creating a transliterator and transliterating text.
+ * Provides text transliteration capabilities, such as obtaining the supported language IDs and transliterating text.
  */
 @!APILevel[
     since: "26.1.0",

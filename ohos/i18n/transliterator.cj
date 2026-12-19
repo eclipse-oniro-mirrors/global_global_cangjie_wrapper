@@ -28,7 +28,7 @@ foreign {
 }
 
 /**
- * Provides text transliteration capabilities, such as creating a transliterator and transliterating text.
+ * Provides text transliteration capabilities, such as obtaining the supported language IDs and transliterating text.
  */
 @!APILevel[
     since: "26.1.0",
